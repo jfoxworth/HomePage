@@ -10,6 +10,7 @@ export const CERTS = [
   { name: 'AWS Certified AI Practitioner', file: 'aws-certified-ai-practitioner.svg' },
   { name: 'Claude Certified Architect – Foundations', file: 'claude_architect.png' },
   { name: 'Claude Certified Developer – Foundations', file: 'claude_developer.png' },
+  { name: 'Claude Certified Architect – Professional', file: 'claude_architect_pro.png' },
 ]
 
 export const SOCIAL_LINKS = [
@@ -93,6 +94,18 @@ export const PROJECTS = [
     stack: ['React', 'Claude', 'RAG', 'Agentic AI', 'Next.js', 'Tailwind', 'PostgreSQL', 'Prisma', 'AWS'],
     href: 'https://www.engentic.tech',
     label: 'Engentic',
+  },
+  {
+    name: 'NASA Post Generator',
+    blurb: 'A remote MCP server that drafts space news posts for @NASASpaceFans',
+    description: [
+      'Ask Claude for a post about the latest space news and get back a draft for X, two alternatives, and a link to the source article. The server reads a news feed, extracts the article, and uses Claude Haiku to write the post. It never posts on its own: a person checks the text and posts it.',
+      'It is written in Python and deployed to AWS with CDK. API Gateway accepts requests only from Anthropic’s published addresses, tool calls require a Cognito sign-in, and rate limits and a monthly budget shut-off keep costs under control.',
+      'Model output is checked in code: length is counted the way X counts it, web addresses written by the model are rejected, and article text is treated as untrusted.',
+    ],
+    stack: ['Python', 'MCP', 'Claude', 'AWS Lambda', 'API Gateway', 'Cognito', 'AWS CDK'],
+    href: 'https://x.com/NASASpaceFans',
+    label: '@NASASpaceFans on X',
   },
   {
     name: 'CheckOnMe',
